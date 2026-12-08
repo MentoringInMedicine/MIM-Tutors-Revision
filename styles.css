@@ -106,3 +106,5 @@ header nav a{justify-content:center}
 }
 @media(max-width:400px){.grades{gap:7px}.gcard p{font-size:12.5px}.badge{font-size:12.5px;padding:6px 10px}}
 .emblem-img{width:104px;height:104px;object-fit:contain;background:#fff;border-radius:50%;box-shadow:0 2px 10px rgba(16,58,95,.12)}
+.donate-nav{background:#f2a900;color:#103a5f!important;font-weight:800;border-radius:999px;padding:.45rem 1.05rem}
+.donate-btn{display:inline-block;margin-top:.85rem;background:#f2a900;color:#103a5f;font-weight:800;padding:.72rem 1.35rem;border-radius:999px;text-decoration:none;box-shadow:0 2px 8px rgba(16,58,95,.18)}
