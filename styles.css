@@ -10,7 +10,7 @@ header{background:var(--navy);color:#fff;display:flex;align-items:center;justify
 header a{color:#fff;text-decoration:none;font-weight:700}
 .brand{display:flex;align-items:center;gap:10px;font-size:26px;font-weight:800;line-height:1}
 .brand small{display:block;font-size:10.5px;font-weight:600;letter-spacing:.3px;font-family:'Nunito',Arial,sans-serif}
-.logo-ic{flex:none}
+.logo-img{flex:none;width:46px;height:46px;object-fit:contain;background:#fff;border-radius:10px;padding:3px}
 #menuBtn{display:none;background:none;border:0;cursor:pointer;padding:8px}
 nav{display:flex;flex-wrap:wrap;gap:9px}
 nav a{background:rgba(255,255,255,.14);border-radius:999px;padding:9px 15px;min-height:44px;display:inline-flex;align-items:center}
